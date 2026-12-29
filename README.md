@@ -68,7 +68,10 @@ A demonstration video is included with this repository to showcase the implement
 
 [![Watch Demo](https://img.youtube.com/vi/LEOangMFD4I/hqdefault.jpg)](https://www.youtube.com/watch?v=LEOangMFD4I)
 
-**Video:** [Hash-Based EXE Launcher – PoC](https://youtu.be/LEOangMFD4I)## Limitations
+**Video:** [Hash-Based EXE Launcher – PoC](https://youtu.be/LEOangMFD4I)
+
+
+## Limitations
 
 - File discovery is restricted to the System32 directory.
 - Hash collisions are possible.
