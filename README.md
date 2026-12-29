@@ -64,7 +64,7 @@ The resulting value is used to identify an executable by its filename.
 ## Proof of Concept
 
 A demonstration video is included with this repository to showcase the implementation and its behavior.
-[2024-07-06_21-29-43.mp4](2024-07-06_21-29-43.mp4)
+https://github.com/pro0o0o/Hash-Based-EXE-Launcher/raw/refs/heads/main/2024-07-06_21-29-43.mp4
 ## Limitations
 
 - File discovery is restricted to the System32 directory.
