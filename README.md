@@ -64,8 +64,11 @@ The resulting value is used to identify an executable by its filename.
 ## Proof of Concept
 
 A demonstration video is included with this repository to showcase the implementation and its behavior.
-<video src="https://github.com/pro0o0o/Hash-Based-EXE-Launcher/raw/refs/heads/main/2024-07-06_21-29-43.mp4" controls width="100%"></video>
-## Limitations
+## Demo
+
+[![Watch Demo](https://img.youtube.com/vi/LEOangMFD4I/hqdefault.jpg)](https://www.youtube.com/watch?v=LEOangMFD4I)
+
+**Video:** [Hash-Based EXE Launcher – PoC](https://youtu.be/LEOangMFD4I)## Limitations
 
 - File discovery is restricted to the System32 directory.
 - Hash collisions are possible.
